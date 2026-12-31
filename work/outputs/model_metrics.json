@@ -1,0 +1,66 @@
+{
+  "chosen": "random_forest",
+  "validation": {
+    "frozen_rule": {
+      "p20": 0.8,
+      "p50": 0.86,
+      "roc_auc": 0.6032822970506694,
+      "average_precision": 0.7595601545088428,
+      "prevalence": 0.6913793103448276
+    },
+    "logistic": {
+      "p20": 0.9,
+      "p50": 0.88,
+      "roc_auc": 0.6596636899371682,
+      "average_precision": 0.8027525066445347,
+      "prevalence": 0.6913793103448276
+    },
+    "random_forest": {
+      "p20": 0.95,
+      "p50": 0.92,
+      "roc_auc": 0.6835704035999387,
+      "average_precision": 0.823173077615399,
+      "prevalence": 0.6913793103448276
+    }
+  },
+  "test": {
+    "frozen_rule": {
+      "p20": 1.0,
+      "p50": 1.0,
+      "roc_auc": 0.6301025143631183,
+      "average_precision": 0.7287077093023975,
+      "prevalence": 0.6217768931511807
+    },
+    "logistic": {
+      "p20": 1.0,
+      "p50": 0.98,
+      "roc_auc": 0.6682930944999235,
+      "average_precision": 0.7612134715097214,
+      "prevalence": 0.6217768931511807
+    },
+    "random_forest": {
+      "p20": 0.95,
+      "p50": 0.92,
+      "roc_auc": 0.6833352596407936,
+      "average_precision": 0.7660987436262512,
+      "prevalence": 0.6217768931511807
+    }
+  },
+  "counts": {
+    "train": 11178,
+    "validation": 580,
+    "test": 44212,
+    "train_clients": 13,
+    "validation_clients": 6,
+    "test_clients": 18
+  },
+  "importance": {
+    "past_momentum": 0.09681568889693819,
+    "past_ctr": 0.029888035962235843,
+    "past_impressions": 0.013230424868926375,
+    "past_cv": 0.010095803322234365,
+    "past_weighted_position": 0.0005526221689721907
+  },
+  "false_alarms_top50": 4,
+  "declines_bottom50": 9
+}
