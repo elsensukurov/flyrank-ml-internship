@@ -1,0 +1,14 @@
+{
+  "eligible": 78905,
+  "action_counts": {
+    "review_refresh": 42352,
+    "monitor": 24441,
+    "protect_monitor": 12112
+  },
+  "top50_client_groups": 13,
+  "top10_action_counts": {
+    "review_refresh": 10
+  },
+  "decision_date": "2026-05-29",
+  "review_minutes_per_case_assumption": 15
+}
